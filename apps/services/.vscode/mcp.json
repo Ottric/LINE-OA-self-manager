@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "encore-local": {
+            "args": [
+                "mcp",
+                "run",
+                "--app=services-cimi"
+            ],
+            "command": "encore"
+        }
+    }
+}

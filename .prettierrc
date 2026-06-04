@@ -1,0 +1,28 @@
+{
+  "endOfLine": "lf",
+  "semi": true,
+  "singleQuote": false,
+  "tabWidth": 2,
+  "trailingComma": "es5",
+  "printWidth": 80,
+  "plugins": [
+    "prettier-plugin-tailwindcss",
+    "@trivago/prettier-plugin-sort-imports"
+  ],
+
+  "tailwindStylesheet": "apps/web/styles/globals.css",
+  "tailwindFunctions": ["cn", "cva"],
+
+  "importOrder": ["^react$", "^next$", "^@?\\w", "^[./]"],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+
+  "overrides": [
+    {
+      "files": "encore.app",
+      "options": {
+        "parser": "json"
+      }
+    }
+  ]
+}

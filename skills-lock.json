@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "skills": {
+    "encore-api": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/api/SKILL.md",
+      "computedHash": "824c3b185a84632cb7c8ef49ec59e5adeacb999ba53cf2a384e5f61436cf6452"
+    },
+    "encore-auth": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/auth/SKILL.md",
+      "computedHash": "a12c0b73412e45038df2d6e210b8247fcd49680d201fd40f1c22bd9d40cc5772"
+    },
+    "encore-bucket": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/bucket/SKILL.md",
+      "computedHash": "fbd8cf9ae7855b164f84ec5c1edbacbb524793562b2e26f085a2954d3bff42cd"
+    },
+    "encore-cache": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/cache/SKILL.md",
+      "computedHash": "d79347dfc6f54e2e8ccbe6e4d5afda63a6cc1de57e3b3a70b85080a3b61a4100"
+    },
+    "encore-code-review": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/code-review/SKILL.md",
+      "computedHash": "9d0c44fb0f1b3a4e8203a38443f13f9c4a01088444fa7a53af14541fd8499bcc"
+    },
+    "encore-cron": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/cron/SKILL.md",
+      "computedHash": "ed190f4e694997373a7ac51f6a11219fd1fc4a1d508c82f4f4d516b321671177"
+    },
+    "encore-database": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/database/SKILL.md",
+      "computedHash": "e94385e58c421db9949ae9af7d62d34b8a86567bb8b13d323bf18d2d5c0fac7b"
+    },
+    "encore-frontend": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/frontend/SKILL.md",
+      "computedHash": "a25f887b06c33cdd630f740bba860fd03cbbf3facecf345ed24f677e6d92917d"
+    },
+    "encore-getting-started": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/getting-started/SKILL.md",
+      "computedHash": "e9a482adfdd450b20b849f5b2ae777172f42d46782350f953b87464e849035b0"
+    },
+    "encore-migrate": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/migrate/SKILL.md",
+      "computedHash": "7780be7c12c1029bb0ed226e5303d354d9c8272be08795dc964867e372aa4e1b"
+    },
+    "encore-pubsub": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/pubsub/SKILL.md",
+      "computedHash": "c3beb1723c53117e216a975b7dfe62ed5d28ba23b03421fc6cb52b4eee841d6c"
+    },
+    "encore-secret": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/secret/SKILL.md",
+      "computedHash": "2ab70e50b451e7dea92249d990d4959a408d20a709d1e3573eb99925d7985d5e"
+    },
+    "encore-service": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/service/SKILL.md",
+      "computedHash": "659a65854ab262dca6ef1f42004496db6685c20e37f9d302c0028b61073a80d3"
+    },
+    "encore-testing": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/testing/SKILL.md",
+      "computedHash": "d1a915895693d317e2840821e57d3e29a6b735c92652b5d807d8d41d663196da"
+    },
+    "encore-webhook": {
+      "source": "encoredev/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/encore-skills/skills/webhook/SKILL.md",
+      "computedHash": "58faae923f92486d0e33c632319ed960454d17360c6f7b7ee1f827d13a0c2d5e"
+    },
+    "shadcn": {
+      "source": "shadcn/ui",
+      "sourceType": "github",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "computedHash": "8f8bcc9024aa068245fac646d654a18c80280e4b06112ccd3e691a8c96cd66bd"
+    }
+  }
+}

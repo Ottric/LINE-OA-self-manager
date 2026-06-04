@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "shadcn": {
+      "command": "npx",
+      "args": ["shadcn@latest", "mcp"]
+    },
+    "encore-local": {
+      "args": ["mcp", "run", "--app=services-cimi"],
+      "command": "encore"
+    }
+  }
+}
