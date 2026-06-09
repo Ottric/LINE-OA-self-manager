@@ -46,7 +46,10 @@ export class EmojiNode extends DecoratorNode<React.ReactElement> {
 
   decorate(): React.ReactElement {
     return (
-      <span style={{ position: "relative", display: "inline-block" }}>
+      <span
+        data-slot="line-emoji"
+        style={{ position: "relative", display: "inline-block" }}
+      >
         &emsp;
         <span
           style={{
@@ -55,7 +58,7 @@ export class EmojiNode extends DecoratorNode<React.ReactElement> {
             left: 0,
             width: "100%",
             height: "100%",
-            backgroundImage: `url("https://stickershop.line-scdn.net/sticonshop/v1/sticon/${this.__productId}/android/${this.__emojiId}.png")`,
+            backgroundImage: `url("/line-emoji/${this.__productId}/${this.__emojiId}.png")`,
             backgroundPosition: "center",
             backgroundSize: "contain",
             backgroundRepeat: "no-repeat",
